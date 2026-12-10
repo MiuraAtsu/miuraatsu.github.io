@@ -19,6 +19,7 @@ body, td {
 
 ----------
 
+test test 20261210
 My primary research interest lies in second language acquisition. So far, I have previously conducted research from various perspectives, including **neurolinguistic**, **pedagogical**, and **theoretical (or generative)** approaches. 
 Below, I have summarized my research projects along with related publications and presentations.
 Please see [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) for more detail.
