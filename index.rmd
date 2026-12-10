@@ -33,24 +33,20 @@ Also follow me on:<a href='https://researchmap.jp/atsushimiura' target='_blank'>
 
 ### Recent News
 
-- I will give a presentation at the 22nd Symposium on Second Language Writing (SSLW 2026) at Kyoto University (October 23-25). See [details](https://pmatsuda.net/sslw/).
+- Our paper on timing of vocabulary instruction was published in the Modern Language Journal.
 
-   1. AI-based feedback vs. model text feedback in L2 writing: Effects on writing quality and learners’ affective factors by Atsushi Doi (Tohoku Univ.), Soma Sekiguchi(Tohoku Univ.), & **Atsushi Miura**
+  - Suzuki, Y., S. Nakamura, M. Terai, et al. 2026. “ Re-Evaluating the “Double-Edged Sword” Effects of Pre-Task Vocabulary Support on Affect in TBLT: A Multisite Preregistered Replication and Extension of Suzuki and Nakamura (2026).” The Modern Language Journal. <https://doi.org/10.1111/modl.70106>.
 
-- I will give three presentations at TL/MAPPL at Hokkaido University (June 20-21). See [details](https://ken.ieice.org/ken/program/index.php?tgs_regid=4a97f9cd92508b5b3d98a66c0e531a41e38145ff63757493fec639718ff59828&tgid=IEICE-TL).
+- We will give a presentation at AILA 2027 World Congress, Vancouver, Canada. (August, 9-13) See [details](https://www.aila2027.com/AILA-2027-World-Congress).
 
-   1. Effects of Extensive L2 exposure on L1 and L2 lexical processing in Japanese children: An ERP study by **Atsushi Miura**, Tomomi Mizuochi-Endo, & Shiro Ojima.
+  1.  Form or meaning? Learners’ attention during repeated task-based interaction using metacognitive instruction. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
 
-   2. Predictive processing in Japanese learners of L2 English: An ERP investigation by Yuhui Huang (Harvard Univ.), **Atsushi Miura**, Jesse Snedeker (Harvard Univ.), Shiro Ojima.
+- We will give a presentation at American Association for Applied Linguistics (AAAL 2027), Atlanta, US. (March, 13-16) See [details](https://www.aaal.org/2027-conference).
 
-   3. Linguistic function of Broca's area revealed by working memory activity recorded by MEG by Manabu Tanifuji, Jihyun Park, **Atsushi Miura**, Shinji Nishimoto (Osaka Univ.), & Hiromu Sakai.
+  1.  Learner’s attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
 
-- I will give a presentation at the 41st Annual Meeting of Japan Biomagnetism and Bioelectromagnetics Society (JBBS) at Iwate, Japan (June 12-13). See [details](https://jbiomag41.sgk.iwate-u.ac.jp/).
+<br> <br>
 
-   1. Delayed picture naming tasks for visualizing spatiotemporal patterns of neural activities estimated from MEG recordings by Manabu Tanifuji, Jihyun Park, **Atsushi Miura**, Itsuki Hamada, Shinji Nishimoto (Osaka Univ.), & Hiromu Sakai.
-
-
-<br> <br> 
 
 
 ### Research interests

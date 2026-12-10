@@ -21,23 +21,25 @@ body, td {
 
 My primary research interest lies in second language acquisition. So far, I have previously conducted research from various perspectives, including **neurolinguistic**, **pedagogical**, and **theoretical (or generative)** approaches. 
 Below, I have summarized my research projects along with related publications and presentations.
-Please see [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202512_Uploaded.pdf) for more detail.
+Please see [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) for more detail.
 
 ---------
 
-## **Neural basis of Second language acquisition**
+## **Neural basis of second language acquisition and processing**
 
 This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda Univ.)](https://ojima-lab.w.waseda.jp/). My PhD project has been accepted for DC2 (see [here](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-25KJ2166)).
 
 *Publication*
 
+-  **Miura, A.**, Mizuochi-Endo, T., & Ojima, S.(2026). Effects of Extensive L2 exposure on L1 and L2 lexical processing in Japanese children: An ERP study.*IEICE Technical Report*
+
+-  Huang, Y., **Miura, A.**, Snedeker, J., & Ojima, S. (2026). Predictive processing in Japanese learners of L2 English: An ERP investigation. *IEICE Technical Report*
+
 -   **Miura, A.**, Shibata, N., & Ojima, S. (2024). Impacts of extensive English exposure on Japanese children: Language skills and brain activity. *Current Issues in L2 Teaching and Research*. 
 
 *Conference Presentation*
 
--   Huang, Y., **Miura, A.**, Snedeker, J., & Ojima, S. (June, 2026). Predictive processing in Japanese learners of L2 English: An ERP investigation. Paper presented at TL/MAPPL. 
-
--   **Miura, A.**, Mizuochi-Endo, T., & Ojima, S. (June, 2026). Effects of Extensive L2 exposure on L1 and L2 lexical processing in Japanese children: An ERP study. Paper presented at TL/MAPPL. 
+-   **Miura, A.** & Ojima, S. (October, 2026). L2 Lexical Learning Trajectories Under Spoken and Written Input: Behavioral and N400 Measures . Poster presented at Second Language Research Forum (SLRF 2026). [Refereed]
 
 -   Ojima, S., **Miura, A.**, & Shibata, N. (October, 2023). How does extremely long exposure to English affect Japanese children's English speaking, academic Japanese, and brain activity?. Paper presented at Tunghai International Conference on Second Language Teaching and Research 2023. [Refereed]
 
@@ -50,7 +52,6 @@ This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda 
 
 - Tanifuji, M., Park, J., **Miura, A.**, Nishimoto, S., & Sakai, H. (June, 2026). Linguistic function of Broca’s area revealed by working memory activity recorded by MEG. Paper presented at TL/MAPPL. 
 
-
 - Tanifuji, M., Park, J., **Miura, A.**, Hamada, I., Nishimoto, S., & Sakai, H. (June, 2026). Delayed picture naming tasks for visualizing spatiotemporal patterns of neural activities estimated from MEG recordings. Paper presented at the 41st Annual Meeting of Japan Biomagnetism and Bioelectromagnetics Society (JBBS). [Refereed]
 
 - **Miura, A.**, Tominaga, J., Park, J., Tanifuji, M., Inoue, T., Kubota, Y., & Sakai, H. (2025). Cortical pathways toward spoken word production: An electrocorticography study using picture naming and word read-aloud tasks. Paper presented at the 10th Sakamoto Tsutomu Memorial Neuroscience workshop.
@@ -61,21 +62,23 @@ This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda 
 
 ## **Instructed Second Language Acquisition**
 
-My Bachelar's degree is on English Language Education. I am really interested in language education and classroom practice. I conducted several kind of research with many collaborators: [Dr. Takayuki Nagamine (UCL)](https://takayukinagamine.github.io/), [Dr. Takumi Uchihara (Tohoku Univ.)](https://takumiuchihara.weebly.com/), [Dr. Yuichi Suzuki (Waseda Univ.)](https://yuichisuzuki.net/) and among others.
+My Bachelar's degree is on English Language Education. I am really interested in language education and classroom practice. I conducted several kind of research with many collaborators: [Dr. Takumi Uchihara (Tohoku Univ.)](https://takumiuchihara.weebly.com/), [Dr. Yuichi Suzuki (Waseda Univ.)](https://yuichisuzuki.net/), [Dr. Takashi Oba (Yokohama National Univ.)](https://er-web.ynu.ac.jp/html/OBA_Takashi/ja.html), and among others.
 
 *Publication*
+
+-   Suzuki, Y., Nakamura, S., Terai, M., **Miura, A.**, Ito, Y., Mikami, R., & Hanzawa, K. (2026). Re-evaluating the "Double-Edged Sword" effects of per-task vocabulary support on Affect in TBLT: A multisite preregistered replication and extention of Suzuki and Nakamura (2026). The modern language journal. Early View. [https://doi.org/10.1111/modl.70106](https://doi.org/10.1111/modl.70106)
 
 -   **Miura, A.** & Nagamine, T. (2022). Using synchronous computer-mediated communication to develop L2 learners’ oral fluency. In J. Levis & A. Guskaroska (eds.),*Proceedings of the 12th Pronunciation in Second Language Learning and Teaching Conference*, held June 2021 virtually at Brock University, St. Catharines, ON. <https://doi.org/10.31274/psllt.13347>
 
 *Conference Presentation*
 
+-   **Miura, A.** (November, 2026). Research-informed TBLT with Snoop: Insights from experimental findings and classroom practice. Paper presented at 52nd Annual International Conference on Language Teaching and Learning & Educational Materials Exhibition (JALT 2026). [Invited]
+
 -   Doi, A., Sekiguchi, S., & **Miura, A.** (October, 2026). AI-based feedback vs. model text feedback in L2 writing: Effects on writing quality and learners’ affective factors. Paper presented at the 22nd Symposium on Second Language Writing (SSLW 2026). [Refereed]
 
+-  Oba, T., **Miura, A.**, & Tanaka, M. (October, 2026) Effects of FFI timing on explicit knowledge and oral production in English past counterfactuals. Paper presented at Second Language Research Forum (SLRF 2026). [Refereed]
+
 -   **Miura, A.** & Nagamine, T. (August, 2023). Writing as your speaking practice tutor: Anatomizing the practice modality on L2 speaking training. Paper presented at the 56th British Association for Applied Linguistics (BAAL). [Refereed]
-
--   Nagamine, T. & **Miura, A.** (April, 2022) Write to speak: Effects of timed writing practice on development of the L2 learners' oral performance. Poster presented at the 10th International Symposium on the Acquisition of Second Language Speech (New Sounds 2022). [Refereed]
-
--   **Miura, A.** & Nagamine, T. (June, 2021) Using synchronous computer-mediated communication to develop L2 learners’ oral fluency. Poster presented at the 12th Annual Pronunciation in Second Language Learning and Teaching conference (PSLLT 2021). [Refereed]
 
 ----------
 
@@ -97,9 +100,6 @@ I originally major in theoretical or generative approaches in my Master's course
 
 -   **Miura, A.** (May, 2022) Sensitivity to silently structured intervener: From L2 learners’ sluicing interpretation. Poster presented at Generative Approaches to Second Language Acquisition (GASLA 16). [Refereed]
 
--   **Miura, A.** (July, 2021) Can parser avoid building the structure with intervention effect? Active gap creation and intervention effect. Poster presented at the International Symposium on Bilingualism (ISB 13). [Refereed]
-
--   **Miura, A.** (June, 2019) The acquisition of control structure by Japanese learners: Focus on the intervention effect. Paper presented at the Japan Second Language Association (J-SLA) The 19th Annual Convention. [Refereed]
 
 ----------
 
@@ -118,9 +118,10 @@ I originally major in theoretical or generative approaches in my Master's course
 ## **Academic Membership**                                                          
 -   J-SLA (The Japan Second Language Association [HP](https://www.j-sla.org/)         
 -   BAAL (British Association for Applied Linguistics) [HP](https://www.baal.org.uk/) 
+
 -   AAAL (American Association for Applied Linguistics)                               
 
 ----------
-For other research outputs, please see my [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202512_Uploaded.pdf) or visit my researchmap page:   <a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a>
+For other research outputs, please see my [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) or visit my researchmap page:   <a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a>
 
 
