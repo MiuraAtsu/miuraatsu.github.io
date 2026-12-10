@@ -21,7 +21,7 @@
 knitr::include_graphics("images/profile.png")
 ```
 
-<br> <br> <br> 早稲田大学基幹理工学研究科3年の三浦篤史です。心理言語学や神経言語学のアプローチを用いて、第二言語習得を研究しています。
+<br> <br> <br> 早稲田大学基幹理工学研究科4年の三浦篤史です。心理言語学や神経言語学のアプローチを用いて、第二言語習得を研究しています。
 <br> 
 <br> email: a.miura[at]asagi.waseda.jp ( "[at]" を "@"に変えてください。)
 <br> 
@@ -33,8 +33,17 @@ knitr::include_graphics("images/profile.png")
 
 ### Recent News
 
-- J-SLARF 2026@東北大学で発表を行います（3月7-8日）
-- AAAL 2026 (American Associatoin for Applied Linguistics)でポスター発表を行います(3月21－24日)
+- Modern Language Journalから共著論文が出版されました。オープンアクセスなのでどなたでもダウンロードできます。
+
+  - Suzuki, Y., S. Nakamura, M. Terai, et al. 2026. “ Re-Evaluating the “Double-Edged Sword” Effects of Pre-Task Vocabulary Support on Affect in TBLT: A Multisite Preregistered Replication and Extension of Suzuki and Nakamura (2026).” The Modern Language Journal. <https://doi.org/10.1111/modl.70106>.
+
+- AILA 2027 World Congressで発表します。[詳細](https://www.aila2027.com/AILA-2027-World-Congress).
+
+  1.  Form or meaning? Learners’ attention during repeated task-based interaction using metacognitive instruction. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
+
+- American Association for Applied Linguistics (AAAL 2027)で発表します。[詳細](https://www.aaal.org/2027-conference).
+
+  1.  Learner’s attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
 
 <br> <br> 
 <br> <br> 
