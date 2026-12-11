@@ -66,7 +66,7 @@ My Bachelar's degree is on English Language Education. I am really interested in
 
 *Publication*
 
--   Suzuki, Y., Nakamura, S., Terai, M., **Miura, A.**, Ito, Y., Mikami, R., & Hanzawa, K. (2026). Re-evaluating the "Double-Edged Sword" effects of per-task vocabulary support on Affect in TBLT: A multisite preregistered replication and extention of Suzuki and Nakamura (2026). The modern language journal. Early View. [https://doi.org/10.1111/modl.70106](https://doi.org/10.1111/modl.70106)
+-   Suzuki, Y., Nakamura, S., Terai, M., **Miura, A.**, Ito, Y., Mikami, R., & Hanzawa, K. (2026). Re-evaluating the "Double-Edged Sword" effects of per-task vocabulary support on Affect in TBLT: A multisite preregistered replication and extension of Suzuki and Nakamura (2026). The modern language journal. Early View. [https://doi.org/10.1111/modl.70106](https://doi.org/10.1111/modl.70106)
 
 -   **Miura, A.** & Nagamine, T. (2022). Using synchronous computer-mediated communication to develop L2 learners’ oral fluency. In J. Levis & A. Guskaroska (eds.),*Proceedings of the 12th Pronunciation in Second Language Learning and Teaching Conference*, held June 2021 virtually at Brock University, St. Catharines, ON. <https://doi.org/10.31274/psllt.13347>
 
@@ -87,6 +87,8 @@ My Bachelar's degree is on English Language Education. I am really interested in
 I originally major in theoretical or generative approaches in my Master's course. Since then, I continue some projects based on theoretical linguistics with some collaborators [Dr. Masahiko Komatsu (Kanagawa Univ.)](https://researchmap.jp/read0204242), and [Mr. Hajime Mori (New York Univ.)](https://sites.google.com/view/morihajime/home/)
 
 *Publication*
+
+-    Komatsu, M. & **Miura, A.** 2026. “The Robustness of Rhythm Metrics and Their Applications to English Language Teaching” [リズム指標の頑健性と英語教育への応用] In The Phonological Society of Japan (Ed), *Explorations in Phonology: Celebrating the 30th Anniversary of the Phonological Society of Japan [音韻論の探究: 日本音韻論学会30周年記念論文集]* (pp. 203-204). Kaitakusha.
 
 -   **Miura, A.** (2024). Sensitivity to silently structured interveners: Sluicing interpretation in L2 learners. *Current Perspectives on Generative SLA - Processing, Influence, and Interfaces. Selected proceedings of the 15th Generative Approaches to Second Language Acquisition Conference* (pp. 220-237). [Book info.](https://benjamins.com/catalog/lald.70)
 
@@ -118,8 +120,8 @@ I originally major in theoretical or generative approaches in my Master's course
 ## **Academic Membership**                                                          
 -   J-SLA (The Japan Second Language Association [HP](https://www.j-sla.org/)         
 -   BAAL (British Association for Applied Linguistics) [HP](https://www.baal.org.uk/) 
-
--   AAAL (American Association for Applied Linguistics)                               
+- 　JSLS (The Japanese Society for Language Sciences) [HP](https://jslsweb.sakura.ne.jp/wp/)
+-   AAAL (American Association for Applied Linguistics) [HP](https://www.aaal.org/)                               
 
 ----------
 For other research outputs, please see my [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) or visit my researchmap page:   <a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a>

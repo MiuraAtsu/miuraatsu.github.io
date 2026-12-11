@@ -19,7 +19,7 @@
 ```
 
 ```{r echo = FALSE, out.width = "35%", out.extra='style="float:left; padding:50px"'}
-knitr::include_graphics("images/profile.png")
+knitr::include_graphics("images/profile2.png")
 ```
 
 <br> <br> <br> I am year PhD student at Waseda University (Japan). I study Second Language Acquisition and Second Language Processing. <br> <br> email: a.miura[at]asagi.waseda.jp (please replace "[at]" with "\@") <br> My CV can be downloaded [here](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) (last updated: June 2026).
