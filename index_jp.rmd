@@ -33,14 +33,16 @@ knitr::include_graphics("images/profile.png")
 
 ### Recent News
 
+- 音韻論学会30周年記念論文集から共著論文が出版されました。
+  - 小松雅彦＆**三浦篤史**(2026). リズム指標の頑健性と英語教育への応用. 日本音韻論学会（編）『音韻論の探究: 日本音韻論学会30周年記念論文集』(pp. 203-204). 開拓社.
+<br> <br> 
 - Modern Language Journalから共著論文が出版されました。オープンアクセスなのでどなたでもダウンロードできます。
-
   - Suzuki, Y., S. Nakamura, M. Terai, et al. 2026. “ Re-Evaluating the “Double-Edged Sword” Effects of Pre-Task Vocabulary Support on Affect in TBLT: A Multisite Preregistered Replication and Extension of Suzuki and Nakamura (2026).” The Modern Language Journal. <https://doi.org/10.1111/modl.70106>.
-
+<br> <br> 
 - AILA 2027 World Congressで発表します。[詳細](https://www.aila2027.com/AILA-2027-World-Congress).
 
   1.  Form or meaning? Learners’ attention during repeated task-based interaction using metacognitive instruction. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
-
+<br> <br> 
 - American Association for Applied Linguistics (AAAL 2027)で発表します。[詳細](https://www.aaal.org/2027-conference).
 
   1.  Learner’s attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
