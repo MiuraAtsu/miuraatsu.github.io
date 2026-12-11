@@ -2,7 +2,7 @@
   title: "Atsushi Miura (三浦篤史)"
 ---
 
-
+```{=html}
 <style type="text/css">
   body, td {
     font-size: 16px;
@@ -16,16 +16,13 @@
     font-size: 12px;
   }
 </style>
+```
 
 ```{r echo = FALSE, out.width = "35%", out.extra='style="float:left; padding:50px"'}
 knitr::include_graphics("images/profile.png")
 ```
 
-<br> <br> <br> I am year PhD student at Waseda University (Japan). I study Second Language Acquisition and Second Language Processing.
-<br> 
-<br> email: a.miura[at]asagi.waseda.jp (please replace "[at]" with "@")
-<br> 
-My CV can be downloaded [here](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202512_Uploaded.pdf) (last updated: 16 December 2025).
+<br> <br> <br> I am year PhD student at Waseda University (Japan). I study Second Language Acquisition and Second Language Processing. <br> <br> email: a.miura[at]asagi.waseda.jp (please replace "[at]" with "\@") <br> My CV can be downloaded [here](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) (last updated: June 2026).
 
 Also follow me on:<a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a> <a href='https://x.com/AtsushiM_SLA' target='_blank'><img src="https://img.icons8.com/fluency/48/null/twitter-squared.png" title="twitter" alt="twitter"/></a> <a href="https://orcid.org/0000-0002-0936-4738"> <a href='https://www.researchgate.net/profile/Atushi-Miura' target='_blank'><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/40/null/external-researchgate-a-social-networking-site-for-scientists-and-researchers-to-share-papers-logo-color-tal-revivo.png" title="researchgate" alt="researchgate"/></a> <br>
 
@@ -33,33 +30,35 @@ Also follow me on:<a href='https://researchmap.jp/atsushimiura' target='_blank'>
 
 ### Recent News
 
-- Our paper on timing of vocabulary instruction was published in the Modern Language Journal.
+- Our paper on L2 rhythm metrics and language education has been published.
 
-  - Suzuki, Y., S. Nakamura, M. Terai, et al. 2026. “ Re-Evaluating the “Double-Edged Sword” Effects of Pre-Task Vocabulary Support on Affect in TBLT: A Multisite Preregistered Replication and Extension of Suzuki and Nakamura (2026).” The Modern Language Journal. <https://doi.org/10.1111/modl.70106>.
+  - Komatsu, M. & **Miura, A.** 2026. “The Robustness of Rhythm Metrics and Their Applications to English Language Teaching” [リズム指標の頑健性と英語教育への応用] In The Phonological Society of Japan (Ed), *Explorations in Phonology: Celebrating the 30th Anniversary of the Phonological Society of Japan* (pp. 203-204). Kaitakusha.
+<br> <br> 
+- Our paper on timing of vocabulary instruction has been published.
 
+  - Suzuki, Y., Nakamura, S., Terai, M. et al. 2026. “ Re-Evaluating the “Double-Edged Sword” Effects of Pre-Task Vocabulary Support on Affect in TBLT: A Multisite Preregistered Replication and Extension of Suzuki and Nakamura (2026).” *The Modern Language Journal*. <https://doi.org/10.1111/modl.70106>.
+<br> <br> 
 - We will give a presentation at AILA 2027 World Congress, Vancouver, Canada. (August, 9-13) See [details](https://www.aila2027.com/AILA-2027-World-Congress).
 
   1.  Form or meaning? Learners’ attention during repeated task-based interaction using metacognitive instruction. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
-
+<br> <br> 
 - We will give a presentation at American Association for Applied Linguistics (AAAL 2027), Atlanta, US. (March, 13-16) See [details](https://www.aaal.org/2027-conference).
 
   1.  Learner’s attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
 
 <br> <br>
 
-
-
 ### Research interests
 
 <img src="https://img.icons8.com/ios/40/null/language-skill.png" width="35" height="35"/> **Second Language Acquisition**
 
-<img src="https://img.icons8.com/external-filled-color-icons-papa-vector/78/external-Abnormalities-Detection-In-Brain-Waves-prosthetics-filled-color-icons-papa-vector.png" alt="analytics" width="40"/>  **Neurolinguistics (Event-Relatied Potential: ERP)** <br>
+<img src="https://img.icons8.com/external-filled-color-icons-papa-vector/78/external-Abnormalities-Detection-In-Brain-Waves-prosthetics-filled-color-icons-papa-vector.png" alt="analytics" width="40"/> **Neurolinguistics (Event-Relatied Potential: ERP)** <br>
 
 <br>
 
 ### Education
 
-<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/>  **2023 - Present**  **PhD student, [Waseda University](https://www.waseda.jp/top/), Japan.**
+<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/> **2023 - Present** **PhD student, [Waseda University](https://www.waseda.jp/top/), Japan.**
 
 Supervisor: [Dr. Shiro Ojima](https://celese.jp/ja/faculty/ojima/)
 
@@ -67,7 +66,7 @@ Supervisor: [Dr. Shiro Ojima](https://celese.jp/ja/faculty/ojima/)
 
 Dissertation supervisor: [Dr Maki Yamane](https://www.kanagawa-u.ac.jp/professor/details/details_101673.html)
 
-<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/>  **2014 - 2018** **Bachelor of Arts, [Kanagawa University](https://www.kanagawa-u.ac.jp/), Japan.**
+<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/> **2014 - 2018** **Bachelor of Arts, [Kanagawa University](https://www.kanagawa-u.ac.jp/), Japan.**
 
 Thesis supervisor: [Professor Kazuyuki Takahashi](https://www.kanagawa-u.ac.jp/professor/details/details_101509.html)
 
