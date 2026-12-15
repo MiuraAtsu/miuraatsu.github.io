@@ -22,7 +22,7 @@
 knitr::include_graphics("images/profile2.png")
 ```
 
-<br> <br> <br> I am year PhD student at Waseda University (Japan). I study Second Language Acquisition and Second Language Processing. <br> <br> email: a.miura[at]asagi.waseda.jp (please replace "[at]" with "\@") <br> My CV can be downloaded [here](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) (last updated: June 2026).
+<br> <br> <br> I am year PhD student at Waseda University (Japan). I study Second Language Acquisition and Second Language Processing. <br> <br> email: a.miura[at]asagi.waseda.jp (please replace "[at]" with "\@") <br> My CV can be downloaded [here](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202612_Uploaded.pdf) (last updated: December 2026).
 
 Also follow me on:<a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a> <a href='https://x.com/AtsushiM_SLA' target='_blank'><img src="https://img.icons8.com/fluency/48/null/twitter-squared.png" title="twitter" alt="twitter"/></a> <a href="https://orcid.org/0000-0002-0936-4738"> <a href='https://www.researchgate.net/profile/Atushi-Miura' target='_blank'><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/40/null/external-researchgate-a-social-networking-site-for-scientists-and-researchers-to-share-papers-logo-color-tal-revivo.png" title="researchgate" alt="researchgate"/></a> <br>
 

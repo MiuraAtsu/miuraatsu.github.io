@@ -21,7 +21,7 @@ body, td {
 
 My primary research interest lies in second language acquisition. So far, I have previously conducted research from various perspectives, including **neurolinguistic**, **pedagogical**, and **theoretical (or generative)** approaches. 
 Below, I have summarized my research projects along with related publications and presentations.
-Please see [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) for more detail.
+Please see [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202612_Uploaded.pdf) for more detail.
 
 ---------
 
@@ -120,10 +120,10 @@ I originally major in theoretical or generative approaches in my Master's course
 ## **Academic Membership**                                                          
 -   J-SLA (The Japan Second Language Association [HP](https://www.j-sla.org/)         
 -   BAAL (British Association for Applied Linguistics) [HP](https://www.baal.org.uk/) 
-- 　JSLS (The Japanese Society for Language Sciences) [HP](https://jslsweb.sakura.ne.jp/wp/)
+-   JSLS (The Japanese Society for Language Sciences) [HP](https://jslsweb.sakura.ne.jp/wp/)
 -   AAAL (American Association for Applied Linguistics) [HP](https://www.aaal.org/)                               
 
 ----------
-For other research outputs, please see my [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202607_Uploaded.pdf) or visit my researchmap page:   <a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a>
+For other research outputs, please see my [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202612_Uploaded.pdf) or visit my researchmap page:   <a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a>
 
 
