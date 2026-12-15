@@ -10,6 +10,8 @@ navbar:
       href: research.html
     - text: "Researchmap"
       href: researchmap.html
+    - text: "Conferenec Map"
+      href: conference_map.html
     - icon: fa-envelope
       href: mailto:a.miura@asagi.waseda.jp
   right:

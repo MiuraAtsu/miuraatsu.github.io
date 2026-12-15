@@ -1,0 +1,615 @@
+---
+title: "Academic Footprints"
+output:
+  html_document:
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+# Install once if needed:
+# install.packages(c("leaflet", "sf", "rnaturalearth", "rnaturalearthdata", "dplyr", "htmltools", "DT"))
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(leaflet)
+library(sf)
+library(rnaturalearth)
+library(dplyr)
+library(htmltools)
+library(DT)
+```
+
+```{r conference-data, include=FALSE}
+# Add one row per conference. Use ISO 3166-1 alpha-3 country codes.
+# Coordinates are city centres, not exact venues.
+# Type: Poster, Oral, Invited Talk, Attendance, etc.
+# Replace NA with a presentation title or conference URL if desired.
+conferences <- tibble::tribble(
+  ~Conference, ~Country, ~ISO3, ~City, ~Date, ~Latitude, ~Longitude, ~Type, ~Authors, ~Presentation, ~URL, ~Attend,
+
+  # ==========================
+  # 2027 (Upcoming)
+  # ==========================
+
+  "AILA 2027 World Congress",
+  "Canada", "CAN", "Vancouver",
+  "2027-08-01", 49.2827, -123.1207,
+  "Oral","Nakanishi, Y., Miura, A., Loewen, S.",
+  "Form or meaning? Learners' attention during repeated task-based interaction using metacognitive instruction",
+  NA_character_,"Upcoming",
+
+  "AAAL 2027",
+  "USA", "USA", "Atlanta",
+  "2027-03-01", 33.7490, -84.3880,
+  "Oral","Nakanishi, Y., Miura, A., Loewen, S.",
+  "Learner's attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks",
+  NA_character_,"Upcoming",
+
+  # ==========================
+  # 2026
+  # ==========================
+
+  "JALT International Conference 2026",
+  "Japan", "JPN", "Nagoya",
+  "2026-11-01", 35.1815, 136.9066,
+  "Invited Talk","Miura, A.",
+  "Research-Informed TBLT with Snoop: Insights from Experimental Findings and Classroom Practice",
+  NA_character_, "In-person",
+
+  "Symposium on Second Language Writing (SSLW 2026)",
+  "Japan", "JPN", "Kyoto",
+  "2026-10-01", 35.0116, 135.7681,
+  "Oral","Doi, A., Miura, A., Sekiguchi, S.",
+  "AI-based feedback vs. model text feedback in L2 writing: Effects on writing quality and learners' affective factors",
+  NA_character_,"In-person",
+
+  "Second Language Research Forum (SLRF 2026)",
+  "Canada", "CAN", "Montreal",
+  "2026-10-02", 45.5019, -73.5674,
+  "Oral","Ohba, T., Miura, A., Tanaka, M.",
+  "Effects of FFI timing on explicit knowledge and oral production in English past counterfactuals",
+  NA_character_,"In-person",
+
+  "Second Language Research Forum (SLRF 2026)",
+  "Canada", "CAN", "Montreal",
+  "2026-10-02", 45.5019, -73.5674,
+  "Poster","Miura, A., Ojima, S.",
+  "L2 lexical learning trajectories under spoken and written input: Behavioral and N400 measures",
+  NA_character_,"In-person",
+
+  "Society for the Neurobiology of Language (SNL 2026)",
+  "Switzerland", "CHE", "Geneva",
+  "2026-09-01", 46.2044, 6.1432,
+  "Poster","Hamada, I., Miura, A., Tanifuji, M., Kubota, Y., Sakai, H.",
+  "ECoG reveals dynamics of cortical connectivity and semantic representations during speech preparation",
+  NA_character_, "Co-author",
+
+  "Japanese Society for Language Sciences (JSLS 2026)",
+  "Japan", "JPN", "Tokyo",
+  "2026-09-01", 35.7092, 139.7193,
+  "Oral","Miura, A.",
+  "Modality effects in L2 lexical learning: Modulation by conceptual novelty across learning trajectories",
+  NA_character_,"In-person",
+
+  "BIOMAG 2026",
+  "China", "CHN", "Beijing",
+  "2026-08-23", 39.9042, 116.4074,
+  "Poster","Tanifuji, M., Park, J., Miura, A., Hamada, I., Nishimoto, S., Sakai, H.",
+  "Isolating language-related working memory in the prefrontal cortex with delayed picture naming and EMG",
+  NA_character_, "Co-author",
+
+  "TL/MAPPL 2026",
+  "Japan", "JPN", "Sapporo",
+  "2026-06-01", 43.0618, 141.3545,
+  "Oral","Tanifuji, M., Park, J., Miura, A., Nishimoto, S., Sakai, H.",
+  "Linguistic function of Broca's area revealed by working memory activity recorded by MEG",
+  NA_character_,"In-person",
+
+  "TL/MAPPL 2026",
+  "Japan", "JPN", "Sapporo",
+  "2026-06-01", 43.0618, 141.3545,
+  "Oral","Huang, Y., Miura, A., Snedeker, J., Ojima, S.",
+  "Predictive Processing in Japanese Learners of L2 English: An ERP Investigation",
+  NA_character_,"In-person",
+
+  "TL/MAPPL 2026",
+  "Japan", "JPN", "Sapporo",
+  "2026-06-01", 43.0618, 141.3545,
+  "Oral","Miura, A., Mizuochi-Endo, T., Ojima, S.",
+  "Effects of Extensive L2 Exposure on L1 and L2 Lexical Processing in Japanese Children: An ERP Study",
+  NA_character_,"In-person",
+
+  "42nd Annual Meeting of Japan Biomagnetism and Bioelectromagnetics Society",
+  "Japan", "JPN", "Morioka",
+  "2026-06-12", 39.7036, 141.1527,
+  "Oral","Tanifuji, M., Park, J., Miura, A., Hamada, I., Nishimoto, S., Sakai, H.",
+  "Delayed picture naming tasks for visualizing spatiotemporal patterns of neural activities estimated from MEG recordings",
+  NA_character_,"Co-author",
+
+  "American Association for Applied Linguistics (AAAL 2026)",
+  "USA", "USA", "Chicago",
+  "2026-04-01", 41.8781, -87.6298,
+  "Poster","Miura, A.",
+  "Tracing the path of lexical learning: How input modality shapes pseudoword knowledge",
+  NA_character_,"In-person",
+
+  "Japan Second Language Acquisition Forum (J-SLARF@Tohoku)",
+  "Japan", "JPN", "Sendai",
+  "2026-03-01", 38.2682, 140.8694,
+  "Invited Talk","Miura, A>",
+  "Tracking lexical acquisition trajectories using behavioral and neurophysiological measures",
+  NA_character_,"In-person",
+
+  "Waseda Linguistic Science Researcher Exchange Meeting 2026",
+  "Japan", "JPN", "Tokyo",
+  "2026-02-01", 35.7092, 139.7193,
+  "Poster","Authors",
+  "Title tentative",
+  NA_character_,"In-person",
+
+  "Waseda Linguistic Science Researcher Exchange Meeting 2026",
+  "Japan", "JPN", "Tokyo",
+  "2026-02-01", 35.7092, 139.7193,
+  "Poster","Authors",
+  "Mapping lexical learning trajectories: The role of input modality and conceptual representation",
+  NA_character_,"In-person",
+
+  # ==========================
+  # 2025
+  # ==========================
+
+  "Neural Codes Seminar (ISBFC 2025)",
+  "Japan", "JPN", "Karuizawa",
+  "2025-09-01", 36.3483, 138.5970,
+  "Invited Talk","Authors",
+  "Neural signatures of spoken word production: Insight from low- and high-frequency ECoG activities",
+  NA_character_,"In-person",
+
+  "5th International Conference on Theoretical East-Asian Psycholinguistics (ICTEAP-5)",
+  "Japan", "JPN", "Tokyo",
+  "2025-04-01", 35.7092, 139.7193,
+  "Poster","Authors",
+  "Universal and/or existential: How L1-Japanese/L2-English learners interpret Free Choice Any",
+  NA_character_,"In-person",
+
+  "5th Yokohama National University English Education Conference",
+  "Japan", "JPN", "Yokohama",
+  "2025-03-01", 35.4437, 139.6380,
+  "Workshop","Authors",
+  "What are effective vocabulary activities? Analysis of learning activities",
+  NA_character_,"In-person",
+
+  "10th Sakamoto Tsutomu Memorial Neuroscience Workshop",
+  "Japan", "JPN", "Tokyo",
+  "2025-01-01", 35.7092, 139.7193,
+  "Oral","Authors",
+  "Cortical pathways toward spoken word production: An electrocorticography study using picture naming and word read-aloud tasks",
+  NA_character_,"In-person",
+
+  # ==========================
+  # 2024
+  # ==========================
+
+  "Society for the Neurobiology of Language (SNL 2024)",
+  "Australia", "AUS", "Brisbane",
+  "2024-10-01", -27.4698, 153.0251,
+  "Poster","Authors",
+  "Spatiotemporal characteristics of semantic facilitation and interference: An MEG study using the cyclic picture-naming task",
+  NA_character_,"In-person",
+
+  "4th WU-HIT Seminar",
+  "Online", "Online", "Online",
+  "2024-08-01", NA_real_, NA_real_,
+  "Invited Talk","Authors",
+  "To what extent does massive second language input affect children's second language and native language lexical processing?",
+  NA_character_,"Online",
+
+  "10th Sakamoto Tsutomu Memorial Neuroscience Workshop",
+  "Japan", "JPN", "Tokyo",
+  "2024-01-01", 35.7092, 139.7193,
+  "Oral","Authors",
+  "Context-dependent neural activities revealed by MEG responses to the blocked-cyclic picture-naming",
+  NA_character_,"In-person",
+
+  # ==========================
+  # 2023
+  # ==========================
+
+  "Tunghai International Conference on Second Language Teaching and Research 2023",
+  "Taiwan", "TWN", "Taichung",
+  "2023-11-01", 24.1477, 120.6736,
+  "Oral","Authors",
+  "How does extremely long exposure to English affect Japanese children's English speaking, academic Japanese, and brain activity?",
+  NA_character_,"Co-author",
+
+  "56th British Association for Applied Linguistics (BAAL 2023)",
+  "United Kingdom", "GBR", "York",
+  "2023-08-01", 53.9590, -1.0815,
+  "Poster","Authors",
+  "Writing as your speaking practice tutor: Anatomizing the practice modality on L2 speaking training",
+  NA_character_,"In-person",
+
+  "166th Annual Conference of the Linguistic Society of Japan",
+  "Japan", "JPN", "Tokyo",
+  "2023-06-01", 35.7092, 139.7193,
+  "Invited Talk","Authors",
+  "How fluent? Comparing international school student, home English learners, and university student",
+  NA_character_,"In-person",
+
+  "3rd Yokohama National University English Education Conference",
+  "Japan", "JPN", "Yokohama",
+  "2023-03-01", 35.4437, 139.6380,
+  "Oral","Authors",
+  "Possibility of skill-transfer in language practice: Effect of written practice on speaking ability",
+  NA_character_,"In-person",
+
+  # ==========================
+  # 2022
+  # ==========================
+
+  "22nd Annual Convention of Japan Second Language Association (J-SLA 2022)",
+  "Japan", "JPN", "Tokyo",
+  "2022-10-01", 35.7092, 139.7193,
+  "Poster","Authors",
+  "Proficiency may not predict sensitivity to intervention effect in sluicing structure",
+  NA_character_,"In-person",
+
+  "Generative Approaches to Second Language Acquisition (GASLA 16)",
+  "Norway", "NOR", "Trondheim",
+  "2022-05-01", 63.4305, 10.3951,
+  "Poster","Authors",
+  "Sensitivity to silently structured intervener: From L2 learners' sluicing interpretation",
+  NA_character_,"In-person",
+
+  "10th International Symposium on the Acquisition of Second Language Speech (New Sounds 2022)",
+  "Spain", "ESP", "Barcelona",
+  "2022-04-01", 41.3874, 2.1686,
+  "Poster","Authors",
+  "Write to speak: Effects of timed writing practice on development of the L2 learners' oral performance",
+  NA_character_,"Co-author",
+
+  "2nd Yokohama National University English Education Conference",
+  "Japan", "JPN", "Yokohama",
+  "2022-03-01", 35.4437, 139.6380,
+  "Oral","Authors",
+  "Using synchronous computer-mediated communication in English classes",
+  NA_character_,"In-person",
+
+  # ==========================
+  # 2021
+  # ==========================
+
+  "International Conference on Education and Technology (ICETECH 2021)",
+  "Indonesia", "IDN", "Madiun",
+  "2021-08-01", -7.6298, 111.5239,
+  "Oral","Authors",
+  "Adopting Synchronous Computer-Mediated Communication into Second Language Classrooms",
+  NA_character_,"Online", 
+
+  "13th International Symposium on Bilingualism (ISB 13)",
+  "Poland", "POL", "Warsaw",
+  "2021-07-01", 52.2297, 21.0122,
+  "Poster","Authors",
+  "Can parser avoid building the structure with intervention effect? Active gap creation and intervention effect",
+  NA_character_,"Online",
+
+  "12th Pronunciation in Second Language Learning and Teaching Conference (PSLLT 2021)",
+  "Canada", "CAN", "St. Catharines",
+  "2021-06-01", 43.1594, -79.2469,
+  "Poster","Authors",
+  "Using synchronous computer-mediated communication to develop L2 learners' oral fluency",
+  NA_character_,"Online",
+
+  # ==========================
+  # 2019
+  # ==========================
+
+  "19th Annual Convention of Japan Second Language Association (J-SLA 2019)",
+  "Japan", "JPN", "Tokyo",
+  "2019-06-01", 35.7092, 139.7193,
+  "Oral","Authors",
+  "The acquisition of control structure by Japanese learners: Focus on the intervention effect",
+  NA_character_, "In-person"
+)
+
+conferences <- conferences %>%
+  mutate(
+    Date = as.Date(Date),
+    Year = format(Date, "%Y"),
+    Month = format(Date, "%Y-%m")
+  ) %>%
+  arrange(desc(Date))
+
+# HTML escape
+esc <- function(x) {
+  as.character(htmlEscape(ifelse(is.na(x), "", x)))
+}
+
+# Conference information for popups
+conference_html <- function(i) {
+
+  x <- conferences[i, ]
+
+  # Highlight my name in the author list
+  authors <- gsub(
+    "Miura, A.",
+    "<strong>Miura, A.</strong>",
+    esc(x$Authors),
+    fixed = TRUE
+  )
+
+  # Conference website
+  link <- if (!is.na(x$URL) && grepl("^https?://", x$URL))
+    paste0(
+      '<br><a href="',
+      htmlEscape(x$URL, attribute = TRUE),
+      '" target="_blank" rel="noopener noreferrer">',
+      'Conference website</a>'
+    ) else ""
+
+  # Popup contents
+  paste0(
+    "<b>", esc(x$Conference), "</b><br>",
+    esc(x$Month), " · ", esc(x$Type),
+    "<br><br>",
+    authors,
+    if (!is.na(x$Presentation))
+      paste0("<br><i>", esc(x$Presentation), "</i>")
+    else "",
+    link
+  )
+}
+
+# Generate HTML for each presentation
+conferences$Details <- vapply(
+  seq_len(nrow(conferences)),
+  conference_html,
+  character(1)
+)
+
+# Aggregate conference information by city
+cities <- conferences %>%
+  filter(!is.na(Latitude), !is.na(Longitude)) %>%
+  group_by(Country, City, Latitude, Longitude) %>%
+  summarise(
+    N = n_distinct(Conference, Date),
+
+    Attendance = case_when(
+      any(Attend == "In-person", na.rm = TRUE) ~ "Attended in person",
+      any(Attend %in% c("Co-author", "Online")) ~ "Co-authored / Online",
+      any(Attend == "Upcoming", na.rm = TRUE) ~ "Upcoming",
+      TRUE ~ "Unknown"
+    ),
+
+    Popup = paste0(
+      "<h4>", esc(first(City)), ", ",
+      esc(first(Country)), "</h4>",
+      paste(Details, collapse = "<hr>")
+    ),
+
+    .groups = "drop"
+  )
+
+# World map
+world <- ne_countries(
+  scale = "medium",
+  returnclass = "sf"
+)
+
+# Highlight conference countries
+world$Visited <- world$adm0_a3 %in% conferences$ISO3 |
+                 world$iso_a3 %in% conferences$ISO3
+```
+
+<style>
+.af-intro {
+  color: #64748b;
+  font-size: 1.08em;
+  margin-bottom: 22px;
+}
+
+.af-stats {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0 24px;
+  flex-wrap: wrap;
+}
+
+.af-stat {
+  flex: 1;
+  min-width: 90px;
+  padding: 16px;
+  border: 1px solid #E8D5D9;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.af-stat strong {
+  display: block;
+  font-size: 30px;
+  color: #8E1728;
+}
+
+.af-stat span {
+  font-size: 13px;
+  color: #A64D5D;
+}
+
+.leaflet-container {
+  border-radius: 10px;
+}
+
+.leaflet-popup-content h4 {
+  margin: 0 0 10px;
+  color: #8E1728;
+}
+</style>
+<div class="af-intro">Exploring the world through research and academic exchange. This map highlights the countries and cities I (or my co-author) have visited for academic conferences.</div>
+
+```{r stats, results='asis'}
+# Countries
+n_countries <- conferences %>%
+  filter(!is.na(ISO3), ISO3 != "Online") %>%
+  summarise(N = n_distinct(ISO3)) %>%
+  pull(N)
+
+# Cities
+n_cities <- conferences %>%
+  filter(!is.na(City), !is.na(ISO3), City != "Online") %>%
+  distinct(ISO3, City) %>%
+  nrow()
+
+# Conferences
+n_conferences <- conferences %>%
+  distinct(Conference, Date) %>%
+  nrow()
+
+# Presentations
+n_presentations <- nrow(conferences)
+
+# Collaborators
+collaborators <- conferences %>%
+  filter(!is.na(Authors)) %>%
+  mutate(
+    Authors = gsub("&\\s*", "", Authors)
+  ) %>%
+  tidyr::separate_rows(
+    Authors,
+    sep = "(?<=\\.),\\s*"
+  ) %>%
+  mutate(
+    Authors = trimws(Authors),
+    Author_ID = tolower(gsub("[[:space:][:punct:]]", "", Authors))
+  ) %>%
+  filter(
+    !Author_ID %in% c("miuraa", "authors", "")
+  ) %>%
+  distinct(Author_ID, .keep_all = TRUE)
+
+n_collaborators <- nrow(collaborators)
+
+# Display
+cat(sprintf(
+  paste0(
+    '<div class="af-stats">',
+    '<div class="af-stat"><strong>%d</strong><span>Countries</span></div>',
+    '<div class="af-stat"><strong>%d</strong><span>Cities</span></div>',
+    '<div class="af-stat"><strong>%d</strong><span>Conferences</span></div>',
+    '<div class="af-stat"><strong>%d</strong><span>Presentations</span></div>',
+    '<div class="af-stat"><strong>%d</strong><span>Collaborators</span></div>',
+    '</div>'
+  ),
+  n_countries,
+  n_cities,
+  n_conferences,
+  n_presentations,
+  n_collaborators
+))
+```
+
+```{r map}
+cities <- cities %>%
+  mutate(
+    Symbol = case_when(
+      Attendance == "Attended in person" ~ "★",
+      Attendance == "Co-authored / Online" ~ "●",
+      Attendance == "Upcoming" ~ "○",
+      TRUE ~ "?"
+    )
+  )
+
+leaflet(world, width = "100%", height = 480,
+        options = leafletOptions(
+          minZoom = 1,
+          worldCopyJump = TRUE
+        )) %>%
+
+  # World map
+  addPolygons(
+    fillColor = ~ifelse(Visited, "#D9A0AA", "#EEEEEE"),
+    fillOpacity = 1,
+    color = "#FFFFFF",
+    weight = 0.5,
+    label = ~admin,
+    highlightOptions = highlightOptions(
+      weight = 1.5,
+      color = "#A64D5D"
+    )
+  ) %>%
+
+  # Display stars and circles
+  addLabelOnlyMarkers(
+    data = cities,
+    lng = ~Longitude,
+    lat = ~Latitude,
+    label = ~Symbol,
+    labelOptions = labelOptions(
+      noHide = TRUE,
+      direction = "center",
+      textOnly = TRUE,
+      style = list(
+        "color" = "#8E1728",
+        "font-size" = "24px",
+        "font-weight" = "bold",
+        "pointer-events" = "none"
+      )
+    )
+  ) %>%
+
+  # Invisible clickable markers for popups
+  addCircleMarkers(
+    data = cities,
+    lng = ~Longitude,
+    lat = ~Latitude,
+    radius = 14,
+    stroke = FALSE,
+    fill = TRUE,
+    fillOpacity = 0,
+    label = ~paste0(City, ": ", N, " conference(s)"),
+    popup = ~Popup,
+    popupOptions = popupOptions(maxWidth = 350)
+  ) %>%
+
+  # Legend
+  addControl(
+    html = HTML(paste0(
+      '<div style="background:white; padding:10px;
+        border-radius:6px; line-height:1.8;">',
+      '<span style="color:#D9A0AA;">■</span>Countries with presentations<br>',
+      '<span style="color:#8E1728; font-size:20px;">★</span> Attended in person<br>',
+      '<span style="color:#8E1728; font-size:20px;">●</span> Co-author / Online<br>',
+      '<span style="color:#8E1728; font-size:20px;">○</span> Upcoming',
+      '</div>'
+    )),
+    position = "bottomright"
+  ) %>%
+
+  setView(lng = 0, lat = 30, zoom = 2)
+```
+
+*Click a city marker to explore its conference history. Larger markers indicate more conferences.*
+
+## Conference History
+
+```{r history}
+conferences %>%
+  transmute(
+    Year,
+    Date = Month,
+    Conference,
+    Country,
+    City,
+    Type,
+    Authors = coalesce(Authors, ""),
+    Presentation = coalesce(Presentation, "")
+  ) %>%
+  datatable(
+    rownames = FALSE,
+    filter = "top",
+    escape = TRUE,
+    options = list(
+      pageLength = 10,
+      autoWidth = TRUE,
+      scrollX = TRUE,
+      order = list(list(1, "desc"))
+    )
+  )
+```
