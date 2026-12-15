@@ -1,6 +1,6 @@
-
 name: "Atsushi Miura"
 output_dir: "docs"
+
 navbar:
   title: "Atsushi Miura"
   left:
@@ -10,16 +10,16 @@ navbar:
       href: research.html
     - text: "Researchmap"
       href: researchmap.html
-    - text: "Conferenec Map"
+    - text: "Conference Map"
       href: conference_map.html
     - icon: fa-envelope
       href: mailto:a.miura@asagi.waseda.jp
   right:
     - text: "日本語"
       href: index_jp.html
-href: http://github.com/atsushimiura.github.io/
+
 output:
   html_document:
     theme: simplex
     includes:
-       in_header: _google.html
+      in_header: _google.html
