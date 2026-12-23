@@ -8,6 +8,7 @@ output: html_document
 body, td {
    font-size: 16px;
 }
+
 <!-- code.r{ -->
 <!--   font-size: 12px; -->
 <!-- } -->
@@ -25,11 +26,15 @@ Please see [CV](https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_20
 
 ---------
 
-## **Neural basis of second language acquisition and processing**
 
-This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda Univ.)](https://ojima-lab.w.waseda.jp/). My PhD project has been accepted for DC2 (see [here](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-25KJ2166)).
+## **Neural basis of (first and) second language acquisition and processing**
 
-*Publication*
+I began exploring the neural basis of language acquisition and processing during my PhD studies. My research primarily uses electroencephalography (EEG) to investigate the neural mechanisms underlying second language acquisition and processing in both children and adults. I am also involved in collaborative research using magnetoencephalography (MEG) and electrocorticography (ECoG) to better understand the neural mechanisms of language processing.
+
+My doctoral research is supervised by [Dr. Shiro Ojima (Waseda Univ.)](https://ojima-lab.w.waseda.jp/) and supported by a JSPS Research Fellowship for Young Scientists (DC2) (see [here](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-25KJ2166)).
+
+<details class="research-details">
+<summary>Publications (Selected)</summary>
 
 -  **Miura, A.**, Mizuochi-Endo, T., & Ojima, S.(2026). Effects of Extensive L2 exposure on L1 and L2 lexical processing in Japanese children: An ERP study.*IEICE Technical Report*
 
@@ -37,7 +42,11 @@ This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda 
 
 -   **Miura, A.**, Shibata, N., & Ojima, S. (2024). Impacts of extensive English exposure on Japanese children: Language skills and brain activity. *Current Issues in L2 Teaching and Research*. 
 
-*Conference Presentation*
+
+</details>
+
+<details class="research-details">
+<summary>Conference Presentations (Selected)</summary>
 
 -   **Miura, A.** & Ojima, S. (October, 2026). L2 Lexical Learning Trajectories Under Spoken and Written Input: Behavioral and N400 Measures . Poster presented at Second Language Research Forum (SLRF 2026). [Refereed]
 
@@ -46,9 +55,16 @@ This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda 
 -   Ojima, S., Shibata, N., **Miura, A.**, Hirose, Y., & Tanaka, H. (June, 2023) An introduction to the linguistics of Japanese children's English learning. Invited conference symposium at the 166th Annual conference of the Linguistic Society of Japan.
 
 
+
+</details>
+
+<br>
+
 *Other than child L2 participants, I also investigate L1 brain activity (with [Dr. Hiromu Sakai (Waseda Univ.)](http://www.blit.sci.waseda.ac.jp/)) and L1/L2 emotion-word processing (with [Dr. Kristopher McEown (Univ. of Tokyo)](https://researchmap.jp/miyezlcRi5op25D).
 
-*Conference Presentation*
+
+<details class="research-details">
+<summary>Conference Presentations (Selected)</summary>
 
 - Tanifuji, M., Park, J., **Miura, A.**, Nishimoto, S., & Sakai, H. (June, 2026). Linguistic function of Broca’s area revealed by working memory activity recorded by MEG. Paper presented at TL/MAPPL. 
 
@@ -58,19 +74,31 @@ This topic is related to my PhD project, supervised by [Dr. Shiro Ojima (Waseda 
 
 - Tominaga, J., **Miura, A.**, Nakajima, K., Patashov, D., Tanifuji, M., Tanaka, K., Tsukahara, A., Miyanaga, H., Tsunematsu, S., Inoue, T., Sakai, H. (2024). Spatiotemporal characteristics of semantic facilitation and interference: An MEG study using the cyclic picture-naming task. Poster presented at Society for the Neurobiology of Language 16th Annual Meeting (SNL 2024). [Refereed]
 
+</details>
+
+
 ----------
 
 ## **Instructed Second Language Acquisition**
 
 My Bachelar's degree is on English Language Education. I am really interested in language education and classroom practice. I conducted several kind of research with many collaborators: [Dr. Takumi Uchihara (Tohoku Univ.)](https://takumiuchihara.weebly.com/), [Dr. Yuichi Suzuki (Waseda Univ.)](https://yuichisuzuki.net/), [Dr. Takashi Oba (Yokohama National Univ.)](https://er-web.ynu.ac.jp/html/OBA_Takashi/ja.html), and among others.
 
-*Publication*
+
+<details class="research-details">
+<summary>Publications (Selected)</summary>
 
 -   Suzuki, Y., Nakamura, S., Terai, M., **Miura, A.**, Ito, Y., Mikami, R., & Hanzawa, K. (2026). Re-evaluating the "Double-Edged Sword" effects of per-task vocabulary support on Affect in TBLT: A multisite preregistered replication and extension of Suzuki and Nakamura (2026). The modern language journal. Early View. [https://doi.org/10.1111/modl.70106](https://doi.org/10.1111/modl.70106)
 
--   **Miura, A.** & Nagamine, T. (2022). Using synchronous computer-mediated communication to develop L2 learners’ oral fluency. In J. Levis & A. Guskaroska (eds.),*Proceedings of the 12th Pronunciation in Second Language Learning and Teaching Conference*, held June 2021 virtually at Brock University, St. Catharines, ON. <https://doi.org/10.31274/psllt.13347>
+-    Komatsu, M. & **Miura, A.** 2026. “The Robustness of Rhythm Metrics and Their Applications to English Language Teaching” [リズム指標の頑健性と英語教育への応用] In The Phonological Society of Japan (Ed), *Explorations in Phonology: Celebrating the 30th Anniversary of the Phonological Society of Japan [音韻論の探究: 日本音韻論学会30周年記念論文集]* (pp. 203-204). Kaitakusha.
 
-*Conference Presentation*
+
+</details>
+
+
+<details class="research-details">
+<summary>Conference Presentations (Selected)</summary>
+
+-   Nakanishi, Y., **Miura, A.**, and Loewen, S. (March, 2027). Learner’s attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks. Paper presented at American Association for Applied Linguistics (AAAL 2027). [Reviewed]
 
 -   **Miura, A.** (November, 2026). Research-informed TBLT with Snoop: Insights from experimental findings and classroom practice. Paper presented at 52nd Annual International Conference on Language Teaching and Learning & Educational Materials Exhibition (JALT 2026). [Invited]
 
@@ -78,7 +106,10 @@ My Bachelar's degree is on English Language Education. I am really interested in
 
 -  Oba, T., **Miura, A.**, & Tanaka, M. (October, 2026) Effects of FFI timing on explicit knowledge and oral production in English past counterfactuals. Paper presented at Second Language Research Forum (SLRF 2026). [Refereed]
 
--   **Miura, A.** & Nagamine, T. (August, 2023). Writing as your speaking practice tutor: Anatomizing the practice modality on L2 speaking training. Paper presented at the 56th British Association for Applied Linguistics (BAAL). [Refereed]
+
+</details>
+
+
 
 ----------
 
@@ -86,7 +117,10 @@ My Bachelar's degree is on English Language Education. I am really interested in
 
 I originally major in theoretical or generative approaches in my Master's course. Since then, I continue some projects based on theoretical linguistics with some collaborators [Dr. Masahiko Komatsu (Kanagawa Univ.)](https://researchmap.jp/read0204242), and [Mr. Hajime Mori (New York Univ.)](https://sites.google.com/view/morihajime/home/)
 
-*Publication*
+
+<details class="research-details">
+<summary>Publications (Selected)</summary>
+
 
 -    Komatsu, M. & **Miura, A.** 2026. “The Robustness of Rhythm Metrics and Their Applications to English Language Teaching” [リズム指標の頑健性と英語教育への応用] In The Phonological Society of Japan (Ed), *Explorations in Phonology: Celebrating the 30th Anniversary of the Phonological Society of Japan [音韻論の探究: 日本音韻論学会30周年記念論文集]* (pp. 203-204). Kaitakusha.
 
@@ -94,7 +128,14 @@ I originally major in theoretical or generative approaches in my Master's course
 
 -   **Miura, A.** & Komatsu, M. (2023). A closer look at the different rhythm metrics in L2 English: Inter-and intra-speaker variability and individual difference. *Language Studies (言語研究), 45*, 107-120. [Download](https://kanagawa-u.repo.nii.ac.jp/records/15369)
 
-*Conference Presentation*
+
+</details>
+
+
+
+<details class="research-details">
+<summary>Conference Presentations (Selected)</summary>
+
 
 -   **Miura, A.**, & Mori, H. (April, 2025) Universal and/or Existential: How L1-Japanese/L2-English Learners Interpret Free Choice *Any*. Poster presented at the 5th International Conference on Theoretical East Asian Psycholinguistics (ICTEAP 5) [Refereed]
 
@@ -102,6 +143,7 @@ I originally major in theoretical or generative approaches in my Master's course
 
 -   **Miura, A.** (May, 2022) Sensitivity to silently structured intervener: From L2 learners’ sluicing interpretation. Poster presented at Generative Approaches to Second Language Acquisition (GASLA 16). [Refereed]
 
+</details>
 
 ----------
 
