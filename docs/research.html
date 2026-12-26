@@ -290,17 +290,73 @@ $(document).ready(function () {
 
 
 <style type="text/css">
+<!-- body, td { -->
+<!--    font-size: 16px; -->
+<!-- } -->
+<!-- <!-- code.r{ -->
+<p>–&gt; <!-- <!--   font-size: 12px; --> –&gt; <!-- <!-- } --> –&gt;
+<!-- <!-- pre { --> –&gt; <!-- <!--   font-size: 12px --> –&gt;
+<!-- <!-- } --> –&gt; <!-- </style> --></p>
+<style type="text/css">
 
 body, td {
-   font-size: 16px;
+  font-size: 16px;
 }
 
-<!-- code.r{ -->
-<!--   font-size: 12px; -->
-<!-- } -->
-<!-- pre { -->
-<!--   font-size: 12px -->
-<!-- } -->
+.main-container {
+  max-width: 1200px !important;
+}
+
+.research-section {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.research-image {
+  flex: 0 0 240px;
+  max-width: 240px;
+  padding-top: 40px;
+}
+
+.research-image img {
+  width: 240px !important;
+  max-width: 100% !important;
+  height: auto;
+}
+
+.research-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.research-content h2 {
+  margin-top: 0;
+}
+
+.research-details {
+  margin: 16px 0;
+}
+
+.research-details summary {
+  font-size: 17px;
+  font-style: italic;
+  color: #8E1728;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .research-section {
+    flex-direction: column;
+  }
+
+  .research-image {
+    flex: none;
+    margin: 0 auto;
+  }
+}
+
 </style>
 <hr />
 <p>My primary research interest lies in second language acquisition. So
@@ -313,9 +369,13 @@ projects along with related publications and presentations. Please see
 href="https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202612_Uploaded.pdf">CV</a>
 for more detail.</p>
 <hr />
+<div class="research-section">
+<div class="research-image">
+<p><img src="images/neural.png" alt="Neural basis" width="240"></p>
+</div>
 <div
 id="neural-basis-of-first-and-second-language-acquisition-and-processing"
-class="section level2">
+class="section level2 research-content" markdown="1">
 <h2><strong>Neural basis of (first and) second language acquisition and
 processing</strong></h2>
 <p>I began exploring the neural basis of language acquisition and
@@ -402,11 +462,17 @@ picture-naming task. Poster presented at Society for the Neurobiology of
 Language 16th Annual Meeting (SNL 2024). [Refereed]</p></li>
 </ul>
 </details>
-<hr />
 </div>
-<div id="instructed-second-language-acquisition" class="section level2">
+</div>
+<hr />
+<div class="research-section">
+<div class="research-image">
+<p><img src="images/instructed.png" alt="Instructed SLA" width="240"></p>
+</div>
+<div id="instructed-second-language-acquisition"
+class="section level2 research-content" markdown="1">
 <h2><strong>Instructed Second Language Acquisition</strong></h2>
-<p>My Bachelar’s degree is on English Language Education. I am really
+<p>My Bachelor’s degree is on English Language Education. I am really
 interested in language education and classroom practice. I conducted
 several kind of research with many collaborators: <a
 href="https://takumiuchihara.weebly.com/">Dr. Takumi Uchihara (Tohoku
@@ -459,10 +525,15 @@ English past counterfactuals. Paper presented at Second Language
 Research Forum (SLRF 2026). [Refereed]</p></li>
 </ul>
 </details>
+</div>
+</div>
 <hr />
+<div class="research-section">
+<div class="research-image">
+<p><img src="images/linguistic.png" alt="Linguistic" width="240"></p>
 </div>
 <div id="linguistic-approaches-to-second-language-acquisition"
-class="section level2">
+class="section level2 research-content" markdown="1">
 <h2><strong>Linguistic Approaches to Second Language
 Acquisition</strong></h2>
 <p>I originally major in theoretical or generative approaches in my
@@ -516,8 +587,9 @@ presented at Generative Approaches to Second Language Acquisition (GASLA
 16). [Refereed]</p></li>
 </ul>
 </details>
-<hr />
 </div>
+</div>
+<hr />
 <div id="software" class="section level2">
 <h2><strong>Software</strong></h2>
 <ul>
@@ -550,6 +622,10 @@ href="https://www.aaal.org/">HP</a></li>
 href="https://github.com/MiuraAtsu/miuraatsu.github.io/blob/main/CV_202612_Uploaded.pdf">CV</a>
 or visit my researchmap page:  
 <a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https://researchmap.jp/outline/img/researchmap130.gif" title="researchmap" alt="researchmap" border="0"/></a></p>
+<p style="font-size: 12px; color: #999; font-style: italic;">
+Illustrations on this page were created with the assistance of Claude
+(Anthropic).
+</p>
 </div>
 
 
