@@ -50,28 +50,32 @@ knitr::include_graphics("images/profile2.png")
 
 ### Research interests
 
-<img src="https://img.icons8.com/ios/40/null/language-skill.png" width="35" height="35"/>   **第二言語習得（Second Language Acquisition）**
+<img src="images/neural.png" width="60" style="vertical-align: middle; margin-right: 10px;"/> **神経科学的アプローチによる第二言語習得研究**
 
-<img src="https://img.icons8.com/external-filled-color-icons-papa-vector/78/external-Abnormalities-Detection-In-Brain-Waves-prosthetics-filled-color-icons-papa-vector.png" alt="analytics" width="40"/>   **神経言語学（事象関連脳電位: ERP）** <br>
+<img src="images/instructed.png" width="60" style="vertical-align: middle; margin-right: 10px;"/> **教室内第二言語習得（ISLA）・外国語教育研究**
+
+<img src="images/linguistic.png" width="60" style="vertical-align: middle; margin-right: 10px;"/> **第二言語習得への言語学的アプローチ**
+
 
 <br>
 
 ### Education
 
-<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/>   **2023 - 現在**   **博士後期課程, [早稲田大学](https://www.waseda.jp/top/).**
+  **2023 - 現在**   **博士後期課程, [早稲田大学](https://www.waseda.jp/top/).**
 
                 指導教員: [尾島 司郎](https://celese.jp/ja/faculty/ojima/)
 
-<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/>   **2018 - 2020**   **修士, [神奈川大学](https://www.kanagawa-u.ac.jp/).**
+  **2018 - 2020**   **修士, [神奈川大学](https://www.kanagawa-u.ac.jp/).**
 
                 指導教員: [山根 麻紀](https://researchmap.jp/read0060165)
 
-<img src="https://img.icons8.com/glyph-neue/40/null/graduation-cap.png" width="35" height="35"/>   **2014 - 2018**   **学士, [神奈川大学](https://www.kanagawa-u.ac.jp/).**
+   **2014 - 2018**   **学士, [神奈川大学](https://www.kanagawa-u.ac.jp/).**
 
                 指導教員: [高橋 一幸](https://researchmap.jp/read0068103)
 
 <br>
 
 ------------------------------------------------------------------------
-
-icons by <a href="https://icons8.com">Icons8
+<p style="font-size: 12px; color: #999; font-style: italic;">
+Illustrations on this page were created with the assistance of Claude (Anthropic).
+</p>

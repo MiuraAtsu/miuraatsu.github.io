@@ -5,20 +5,6 @@ output: html_document
 
 <style type="text/css">
 
-<!-- body, td { -->
-<!--    font-size: 16px; -->
-<!-- } -->
-
-<!-- <!-- code.r{ --> -->
-<!-- <!--   font-size: 12px; --> -->
-<!-- <!-- } --> -->
-<!-- <!-- pre { --> -->
-<!-- <!--   font-size: 12px --> -->
-<!-- <!-- } --> -->
-<!-- </style> -->
-
-<style type="text/css">
-
 body, td {
   font-size: 16px;
 }
@@ -248,13 +234,13 @@ I originally major in theoretical or generative approaches in my Master's course
 
 ## **Software**      
 
-- **Brain imaging**: *MATLAB(EEGLAB, ERPLAB)*
+- **Brain imaging**: *[MATLAB](https://jp.mathworks.com/products/matlab.html)([EEGLAB](https://sccn.ucsd.edu/eeglab/), [ERPLAB](https://erpinfo.org/erplab))*
 
-- **Statistical Analysis**: *R/R Studio*, *JASP*
+- **Statistical Analysis**: *[R/R Studio](https://posit.co/products/open-source/rstudio)*, *[JASP](https://jasp-stats.org/)*
 
-- **Phonetic/phonological Analysis**: *Praat*, *Audacity*
+- **Phonetic/phonological Analysis**: *[Praat](https://www.fon.hum.uva.nl/praat/)*, *[Audacity](https://www.audacityteam.org/)*
 
-- **Experimental Platform**: *E-Prime*, *Gorilla*
+- **Experimental Platform**: *[E-Prime](https://pstnet.com/products/e-prime/)*, *[Gorilla](https://gorilla.sc/)*
 
 ----------
 
