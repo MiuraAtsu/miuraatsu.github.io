@@ -301,6 +301,42 @@ $(document).ready(function () {
   pre {
     font-size: 12px;
   }
+  
+  
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 25px 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #E8D5D9;
+}
+
+.news-image {
+  flex: 0 0 110px;
+  max-width: 110px;
+}
+
+.news-image img {
+  width: 100%;
+  height: auto;
+}
+
+.news-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.news-content p {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .news-image {
+    flex: 0 0 75px;
+    max-width: 75px;
+  }
+}
 </style>
 <p><img src="images/profile2.png" alt="" width="35%" style="float:left; padding:50px" /></p>
 <p><br> <br> <br>
@@ -316,14 +352,29 @@ $(document).ready(function () {
 <p><br> <br> <br> <br> <br></p>
 <div id="recent-news" class="section level3">
 <h3>Recent News</h3>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/PSJ_2026.jpg" alt="PSJ2026" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
 <ul>
 <li><p>音韻論学会30周年記念論文集から共著論文が出版されました。</p>
 <ul>
 <li>小松雅彦＆<strong>三浦篤史</strong>(2026).
 リズム指標の頑健性と英語教育への応用.
 日本音韻論学会（編）『音韻論の探究:
-日本音韻論学会30周年記念論文集』(pp. 203-204). 開拓社. <br> <br></li>
+日本音韻論学会30周年記念論文集』(pp. 203-204). 開拓社.<a
+href="https://www.kaitakusha.co.jp/book/book.php?c=2448">Link</a></li>
 </ul></li>
+</ul>
+</div>
+</div>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/MLJ.jpg" alt="MLJ" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
+<ul>
 <li><p>Modern Language
 Journalから共著論文が出版されました。オープンアクセスなのでどなたでもダウンロードできます。</p>
 <ul>
@@ -334,6 +385,15 @@ Nakamura (2026).” The Modern Language Journal. <a
 href="https://doi.org/10.1111/modl.70106"
 class="uri">https://doi.org/10.1111/modl.70106</a>. <br> <br></li>
 </ul></li>
+</ul>
+</div>
+</div>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/AILA2027.jpg" alt="AILA 2027" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
+<ul>
 <li><p>AILA 2027 World Congressで発表します。<a
 href="https://www.aila2027.com/AILA-2027-World-Congress">詳細</a>.</p>
 <ol style="list-style-type: decimal">
@@ -342,6 +402,15 @@ interaction using metacognitive instruction. by Yuko Nakanishi (Michigan
 State Univ.), <strong>Atsushi Miura</strong>, and Shawn Loewen (Michigan
 State Univ.). <br> <br></li>
 </ol></li>
+</ul>
+</div>
+</div>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/AAAL2027.png" alt="AAAL 2027" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
+<ul>
 <li><p>American Association for Applied Linguistics (AAAL
 2027)で発表します。<a
 href="https://www.aaal.org/2027-conference">詳細</a>.</p>
@@ -352,6 +421,8 @@ Nakanishi (Michigan State Univ.), <strong>Atsushi Miura</strong>, and
 Shawn Loewen (Michigan State Univ.).</li>
 </ol></li>
 </ul>
+</div>
+</div>
 <p><br> <br> <br> <br></p>
 </div>
 <div id="research-interests" class="section level3">
@@ -380,10 +451,6 @@ href="https://www.kanagawa-u.ac.jp/">神奈川大学</a>.</strong></p>
 href="https://researchmap.jp/read0068103">高橋 一幸</a></p>
 <p><br></p>
 <hr />
-<p style="font-size: 12px; color: #999; font-style: italic;">
-Illustrations on this page were created with the assistance of Claude
-(Anthropic).
-</p>
 </div>
 
 

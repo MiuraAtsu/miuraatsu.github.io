@@ -301,6 +301,42 @@ $(document).ready(function () {
   pre {
     font-size: 12px;
   }
+  
+  
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 25px 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #E8D5D9;
+}
+
+.news-image {
+  flex: 0 0 110px;
+  max-width: 110px;
+}
+
+.news-image img {
+  width: 100%;
+  height: auto;
+}
+
+.news-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.news-content p {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .news-image {
+    flex: 0 0 75px;
+    max-width: 75px;
+  }
+}
 </style>
 <p><img src="images/profile2.png" alt="" width="35%" style="float:left; padding:50px" /></p>
 <p><br> <br> <br> I am a fourth-year PhD student at Waseda University,
@@ -316,8 +352,14 @@ on:<a href='https://researchmap.jp/atsushimiura' target='_blank'><img src="https
 <a href='https://www.researchgate.net/profile/Atushi-Miura' target='_blank'><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/40/null/external-researchgate-a-social-networking-site-for-scientists-and-researchers-to-share-papers-logo-color-tal-revivo.png" title="researchgate" alt="researchgate"/></a>
 <br></p>
 <p><br> <br> <br> <br> <br></p>
-<div id="recent-news" class="section level3">
-<h3>Recent News</h3>
+<hr />
+<div id="recent-news" class="section level1">
+<h1><strong>Recent News</strong></h1>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/PSJ_2026.jpg" alt="PSJ2026" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
 <ul>
 <li><p>Our paper on L2 rhythm metrics and language education has been
 published.</p>
@@ -327,10 +369,17 @@ of Rhythm Metrics and Their Applications to English Language Teaching”
 [リズム指標の頑健性と英語教育への応用] In The Phonological Society of
 Japan (Ed), <em>Explorations in Phonology: Celebrating the 30th
 Anniversary of the Phonological Society of Japan</em> (pp. 203-204).
-Kaitakusha.</li>
+Kaitakusha. <a
+href="https://www.kaitakusha.co.jp/book/book.php?c=2448">Link</a></li>
 </ul></li>
 </ul>
-<p><br></p>
+</div>
+</div>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/MLJ.jpg" alt="MLJ" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
 <ul>
 <li><p>Our paper on timing of vocabulary instruction has been
 published.</p>
@@ -344,7 +393,13 @@ Nakamura (2026). The modern language journal. Early View. (Open Access)
 href="https://doi.org/10.1111/modl.70106">https://doi.org/10.1111/modl.70106</a></li>
 </ul></li>
 </ul>
-<p><br></p>
+</div>
+</div>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/AILA2027.jpg" alt="AILA 2027" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
 <ul>
 <li><p>We will give a presentation at AILA 2027 World Congress,
 Vancouver, Canada. (August, 9-13) See <a
@@ -356,7 +411,13 @@ State Univ.), <strong>Atsushi Miura</strong>, and Shawn Loewen (Michigan
 State Univ.).</li>
 </ul></li>
 </ul>
-<p><br></p>
+</div>
+</div>
+<div class="news-item">
+<div class="news-image" style="flex: 0 0 150px; max-width: 200px;">
+<p><img src="images/AAAL2027.png" alt="AAAL 2027" style="width: 150px; height: auto;"></p>
+</div>
+<div class="news-content" markdown="1">
 <ul>
 <li><p>We will give a presentation at American Association for Applied
 Linguistics (AAAL 2027), Atlanta, US. (March, 13-16) See <a
@@ -368,10 +429,12 @@ Nakanishi (Michigan State Univ.), <strong>Atsushi Miura</strong>, and
 Shawn Loewen (Michigan State Univ.).</li>
 </ul></li>
 </ul>
-<p><br> <br></p>
 </div>
-<div id="research-interests" class="section level3">
-<h3>Research interests</h3>
+</div>
+<hr />
+</div>
+<div id="research-interests" class="section level1">
+<h1><strong>Research interests</strong></h1>
 <p><img src="images/neural.png" width="60" style="vertical-align: middle; margin-right: 10px;"/>
 <strong>Neuroscientific Approaches to Second Language
 Acquisition</strong></p>
@@ -381,9 +444,10 @@ Acquisition</strong></p>
 <strong>Linguistic Approaches to Second Language
 Acquisition</strong></p>
 <p><br></p>
+<hr />
 </div>
-<div id="education" class="section level3">
-<h3>Education</h3>
+<div id="education" class="section level1">
+<h1><strong>Education</strong></h1>
 <p><strong>2023 - Present</strong> <strong>PhD student, <a
 href="https://www.waseda.jp/top/">Waseda University</a>,
 Japan.</strong></p>
@@ -403,10 +467,6 @@ href="https://www.kanagawa-u.ac.jp/professor/details/details_101509.html">Profes
 Kazuyuki Takahashi</a></p>
 <p><br></p>
 <hr />
-<p style="font-size: 12px; color: #999; font-style: italic;">
-Illustrations on this page were created with the assistance of Claude
-(Anthropic).
-</p>
 </div>
 
 

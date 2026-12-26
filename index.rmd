@@ -15,6 +15,42 @@
   pre {
     font-size: 12px;
   }
+  
+  
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin: 25px 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #E8D5D9;
+}
+
+.news-image {
+  flex: 0 0 110px;
+  max-width: 110px;
+}
+
+.news-image img {
+  width: 100%;
+  height: auto;
+}
+
+.news-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.news-content p {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .news-image {
+    flex: 0 0 75px;
+    max-width: 75px;
+  }
+}
 </style>
 ```
 
@@ -28,33 +64,76 @@ Also follow me on:<a href='https://researchmap.jp/atsushimiura' target='_blank'>
 
 <br> <br> <br> <br> <br>
 
-### Recent News
+----------
+
+# **Recent News**
+
+<div class="news-item">
+
+<div class="news-image"style="flex: 0 0 150px; max-width: 200px;">
+<img src="images/PSJ_2026.jpg" alt="PSJ2026" style="width: 150px; height: auto;">
+</div>
+
+<div class="news-content" markdown="1">
+
 
 - Our paper on L2 rhythm metrics and language education has been published.
 
-  - Komatsu, M. & **Miura, A.** 2026. “The Robustness of Rhythm Metrics and Their Applications to English Language Teaching” [リズム指標の頑健性と英語教育への応用] In The Phonological Society of Japan (Ed), *Explorations in Phonology: Celebrating the 30th Anniversary of the Phonological Society of Japan* (pp. 203-204). Kaitakusha.
+  - Komatsu, M. & **Miura, A.** 2026. “The Robustness of Rhythm Metrics and Their Applications to English Language Teaching” [リズム指標の頑健性と英語教育への応用] In The Phonological Society of Japan (Ed), *Explorations in Phonology: Celebrating the 30th Anniversary of the Phonological Society of Japan* (pp. 203-204). Kaitakusha. [Link](https://www.kaitakusha.co.jp/book/book.php?c=2448)
 
-<br> 
+</div>
+</div>
+
+<div class="news-item">
+
+<div class="news-image"style="flex: 0 0 150px; max-width: 200px;">
+<img src="images/MLJ.jpg" alt="MLJ" style="width: 150px; height: auto;">
+</div>
+
+<div class="news-content" markdown="1">
+
 
 - Our paper on timing of vocabulary instruction has been published.
 
   - Suzuki, Y., Nakamura, S., Terai, M., **Miura, A.**, Ito, Y., Mikami, R., & Hanzawa, K. (2026). Re-evaluating the "Double-Edged Sword" effects of per-task vocabulary support on Affect in TBLT: A multisite preregistered replication and extension of Suzuki and Nakamura (2026). The modern language journal. Early View. (Open Access) [https://doi.org/10.1111/modl.70106](https://doi.org/10.1111/modl.70106)
-  
-<br> 
+
+</div>
+</div>
+
+<div class="news-item">
+
+<div class="news-image"style="flex: 0 0 150px; max-width: 200px;">
+<img src="images/AILA2027.jpg" alt="AILA 2027" style="width: 150px; height: auto;">
+</div>
+
+<div class="news-content" markdown="1">
 
 - We will give a presentation at AILA 2027 World Congress, Vancouver, Canada. (August, 9-13) See [details](https://www.aila2027.com/AILA-2027-World-Congress).
 
   - Form or meaning? Learners’ attention during repeated task-based interaction using metacognitive instruction. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
 
-<br> 
+</div>
+</div>
+
+<div class="news-item">
+
+<div class="news-image"style="flex: 0 0 150px; max-width: 200px;">
+<img src="images/AAAL2027.png" alt="AAAL 2027" style="width: 150px; height: auto;">
+</div>
+
+<div class="news-content" markdown="1">
 
 - We will give a presentation at American Association for Applied Linguistics (AAAL 2027), Atlanta, US. (March, 13-16) See [details](https://www.aaal.org/2027-conference).
 
   - Learner’s attentional focus and speaking performance: The role of metacognitive instruction during repeated interactive tasks. by Yuko Nakanishi (Michigan State Univ.), **Atsushi Miura**, and Shawn Loewen (Michigan State Univ.).
 
-<br> <br>
 
-### Research interests
+</div>
+</div>
+
+----------
+
+# **Research interests**
 
 <img src="images/neural.png" width="60" style="vertical-align: middle; margin-right: 10px;"/> **Neuroscientific Approaches to Second Language Acquisition**
 
@@ -65,7 +144,9 @@ Also follow me on:<a href='https://researchmap.jp/atsushimiura' target='_blank'>
 
 <br>
 
-### Education
+----------
+
+# **Education**
 
  **2023 - Present** **PhD student, [Waseda University](https://www.waseda.jp/top/), Japan.**
 
@@ -83,6 +164,3 @@ Thesis supervisor: [Professor Kazuyuki Takahashi](https://www.kanagawa-u.ac.jp/p
 
 ------------------------------------------------------------------------
 
-<p style="font-size: 12px; color: #999; font-style: italic;">
-Illustrations on this page were created with the assistance of Claude (Anthropic).
-</p>
